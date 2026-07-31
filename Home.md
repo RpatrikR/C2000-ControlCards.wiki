@@ -2,9 +2,16 @@
 
 Welcome to the official documentation page.
 
-## Boards
+The **C2000 Control Cards** project provides a family of compact control cards based on Texas Instruments C2000™ real-time microcontrollers. The boards are designed for rapid development, research, education, and industrial control applications.
 
-- [M.2 (2260)](M.2)
-- [PCIe x16](PCIe‐x16)
+## Available Boards
+
+- [M.2 (2260) Control Card](M.2)
+- [PCIe x16 Control Card](PCIe‐x16)
 
 ## Resources
+
+
+## Downloads
+
+- KiCad Symbols and Footprints
