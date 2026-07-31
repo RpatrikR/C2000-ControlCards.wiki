@@ -13,8 +13,18 @@ Card is assembled with HTQFP-100 package (PZP)
 ## Features
 
 - 6-Layer PCB
-- PCIe x16 interface
-- On-Board power supply
+- Custom PCIe x16 interface
+- Compact size (84.5mm x 42.5mm)
+- 42x GPIO
+- 24x Analog inputs
+  - On-Board precision **3.0V** reference
+  - All analog inputs include a **100 Ω / 1 nF RC low-pass (bucket) filter**.
+- On-board power supply for DSP and peripherals.
+  - Input voltage **6 - 15V**
+- Auxiliary power outputs available on the connector:
+  - **3.3 V / 200 mA**
+  - **5.0 V / 200 mA**
+ 
 
 ## Documentation
 
