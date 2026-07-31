@@ -39,6 +39,21 @@ The analog inputs are **not protected** against overvoltage.
 - Exceeding this voltage may cause **permanent damage** to the DSP.
 - The carrier board **must implement appropriate protection circuitry**
 
+## Recomended Components
+
+### M.2 Connector
+| Component | Manufacturer | Part Number |
+|----------|:------------:|-------------|
+| M.2 Socket (Key M, 67-pin) | Amphenol | [MDT275M02001](https://www.mouser.sk/en/ProductDetail/Amphenol-FCI/MDT275M02001?qs=lrCDz5EUXIa69GdSlBLTlg%3D%3D) |
+| M.2 Socket (Key M, 67-pin) | LOTES | [APCI0146-P001A](https://jlcpcb.com/partdetail/LOTES-APCI0146P001A/C841645)|
+
+### Threaded Standoff
+| Component | Manufacturer | Part Number |
+|----------|:------------:|-------------|
+|M2 Connector Standoff| Amphenol| [MDT420STD001](https://www.mouser.sk/en/ProductDetail/Amphenol-FCI/MDT420STD001?qs=f0XwdVL6WurAzera5DKYMQ%3D%3D)|
+
+
+
 ## Control Card Pinout
 
 <table>
