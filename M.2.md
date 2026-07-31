@@ -20,7 +20,7 @@ Card is assembled with HTQFP-100 package (PZP)
 
 ## Electrical Characteristics
 - Supply voltage **3.3V**
-- Logic voltage level: **3.3 V**
+- Digital voltage level: **3.3 V**
 - Analog voltage level **3.0V**
 
 ## Carrier board requirements
