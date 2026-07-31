@@ -24,6 +24,9 @@ Card is assembled with HTQFP-100 package (PZP)
 - Auxiliary power outputs available on the connector:
   - **3.3 V / 200 mA**
   - **5.0 V / 200 mA**
+- 11x Dedicated ePWM outputs
+  - Buffered outputs
+  - Selectable output voltage (3V3 or 5V)
 
 ## Electrical Characteristics
 - Supply voltage **6 - 15V**
