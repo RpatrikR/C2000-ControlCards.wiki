@@ -1,6 +1,6 @@
 # C2000 M.2 Control Card 
 
-## Overview
+## 📖Overview
 
 High-performance control card with TMS320F28P650SK6 or TMS320F28P650DK6
 
@@ -8,7 +8,7 @@ Card is assembled with HTQFP-100 package (PZP)
 
 ![TopRender](https://github.com/RpatrikR/C2000-ControlCards/blob/main/docs/images/M.2/TopRender.png)
 
-## Features
+## ✨Features
 
 - 6-Layer PCB
 - Custom M.2 interface
@@ -18,12 +18,12 @@ Card is assembled with HTQFP-100 package (PZP)
   - On-Board precision **3.0V** reference
   - All analog inputs include a **100 Ω / 1 nF RC low-pass (bucket) filter**.
 
-## Electrical Characteristics
+## ⚡Electrical Characteristics
 - Supply voltage **3.3V**
 - Digital voltage level: **3.3 V**
 - Analog voltage level **3.0V**
 
-## Carrier board requirements
+## 📋Carrier board requirements
 
 The carrier board **must**:
 - Provide a regulated **3.3 V ±5%** power supply
@@ -41,7 +41,7 @@ The analog inputs are **not protected** against overvoltage.
 - Exceeding this voltage may cause **permanent damage** to the DSP.
 - The carrier board **must implement appropriate protection circuitry**
 
-## Recomended Components
+## 🧰Recomended Components
 
 ### M.2 Connector
 | Component | Manufacturer | Part Number |
@@ -60,7 +60,7 @@ The analog inputs are **not protected** against overvoltage.
 |Tag-Connect 2050| Tag-Connect|[TC2050-IDC](https://www.tag-connect.com/product/tc2050-idc-tag-connect-2050-idc)|
 
 
-## Boot Configuration
+## 🔧Boot Configuration
 
 The control card includes an **BOOT DIP switch (SW2)** that allows selection of the DSP boot mode.
 
@@ -73,7 +73,7 @@ The control card includes an **BOOT DIP switch (SW2)** that allows selection of 
 | ON  | OFF | SCI / Wait Boot | SCI Boot |
 | ON  | ON  | Parallel IO     | Parallel IO Boot |
 
-## Control Card Pinout
+## 📌Control Card Pinout
 
 <table>
 <tr>
