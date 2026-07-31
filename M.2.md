@@ -15,8 +15,8 @@ Card is assembled with HTQFP-100 package (PZP)
 - Compact format 2260 (22mm x 60mm)
 - 35x GPIO
 - 16x Analog inputs
-- On-Board precision **3.0V** reference
-- All analog inputs include a **100 Ω / 1 nF RC low-pass (bucket) filter**.
+  - On-Board precision **3.0V** reference
+  - All analog inputs include a **100 Ω / 1 nF RC low-pass (bucket) filter**.
 
 ## Electrical Characteristics
 - Supply voltage **3.3V**
