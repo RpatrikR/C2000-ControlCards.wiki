@@ -14,7 +14,7 @@ Card is assembled with HTQFP-100 package (PZP)
 - Custom M.2 interface
 - Compact format 2260
 
-## Pinout
+## Control Card Pinout
 
 <table>
 <tr>
