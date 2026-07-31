@@ -55,6 +55,19 @@ The analog inputs are **not protected** against overvoltage.
 |-----------|:------------:|-------------|
 |Tag-Connect 2050| Tag-Connect|[TC2050-IDC](https://www.tag-connect.com/product/tc2050-idc-tag-connect-2050-idc)|
 
+## 🔧Boot Configuration
+
+The control card includes an **BOOT DIP switch (SW2)** that allows selection of the DSP boot mode.
+
+### DIP Switch Configuration
+
+| SW1 | SW2 |     Boot Mode   | Description |
+|:---:|:---:|:---------------:|:-----------:|
+| OFF | OFF | Flash / USB     | Boot from internal Flash memory *(default)* |
+| OFF | ON  | CAN             | Boot from CAN Interface |
+| ON  | OFF | SCI / Wait Boot | SCI Boot |
+| ON  | ON  | Parallel IO     | Parallel IO Boot |
+
 ## 📌Control Card Pinout
 
 <table>
