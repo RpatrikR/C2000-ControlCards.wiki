@@ -52,6 +52,11 @@ The analog inputs are **not protected** against overvoltage.
 |----------|:------------:|-------------|
 |M2 Connector Standoff| Amphenol| [MDT420STD001](https://www.mouser.sk/en/ProductDetail/Amphenol-FCI/MDT420STD001?qs=f0XwdVL6WurAzera5DKYMQ%3D%3D)|
 
+### Programming
+| Component | Manufacturer | Part Number |
+|-----------|:------------:|-------------|
+|Tag-Connect 2050| Tag-Connect|[TC2050-IDC](https://www.tag-connect.com/product/tc2050-idc-tag-connect-2050-idc)|
+
 
 
 ## Control Card Pinout
