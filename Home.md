@@ -13,5 +13,6 @@ The **C2000 Control Cards** project provides a family of compact control cards b
 
 
 ## Downloads
-- 🧩 [STEP models (.zip)](https://github.com/RpatrikR/C2000-ControlCards/blob/5003c34094322de7de74f2b22e7279711121f91b/downloads/3dmodels.zip)
-- 📦 KiCad Libraries
+- 📐 [STEP models (.zip)](https://github.com/RpatrikR/C2000-ControlCards/blob/5003c34094322de7de74f2b22e7279711121f91b/downloads/3dmodels.zip)
+- 🧩 [KiCad Symbols (.kicad_sym)](https://github.com/RpatrikR/C2000-ControlCards/blob/4750add656535db8899f26d4b40a2d8936ad47ab/downloads/symbols/!C2000_ControlCards.kicad_sym)
+- 🦶 [KiCad Footprints (.pretty)]()
