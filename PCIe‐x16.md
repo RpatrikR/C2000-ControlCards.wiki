@@ -63,38 +63,79 @@ The analog inputs are **not protected** against overvoltage.
 | B7  | **GND** | Power  | 🔵 |
 | B8  | **5V OUT**  | Power Out  | 🟢 |
 | B9  | **5V OUT**  | Power Out  | 🟢 |
-| B7  | **GND** | Power  | 🔵 |
-| B7  | **GND** | Power  | 🔵 |
-| B7  | **GND** | Power  | 🔵 |
-| 17 | GPIO85  | GPIO  | - |
-| 19 | GPIO25  | GPIO  | - |
-| 21 | GPIO80  | GPIO  | - |
-| 23 | GPIO78  | GPIO  | - |
-| 25 | GPIO73  | GPIO  | - |
-| 27 | GPIO71  | GPIO  | - |
-| 29 | GPIO70  | GPIO  | - |
-| 31 | GPIO47  | GPIO  | - |
-| 33 | GPIO42  | GPIO  | - |
-| 35 | GPIO69  | GPIO  | - |
-| 37 | GPIO43  | GPIO  | - |
-| 39 | **GND** | Power | 🔵 |
-| 41 | A14/B14/C14 | AIN  | ADC |
-| 43 | A15/B15/C15 | AIN  | ADC |
-| 45 | B1/DACC | AIN  | ADC / DAC |
-| 47 | B6  | AIN  | ADC |
-| 49 | B7  | AIN  | ADC |
-| 51 | A6  | AIN  | ADC |
-| 53 | A10 | AIN  | ADC |
-| 55 | A11 | AIN  | ADC |
-| 57 | **GND** | Power | 🔵 |
-| **KEY** | - | Connector key | - |
-| 67 | XRSn | Reset | 🟡 |
-| 69 | **3V3** | Power | 🔴 |
-| 71 | **3V3** | Power | 🔴 |
-| 73 | **3V3** | Power | 🔴 |
-| 75 | **3V3** | Power | 🔴 |
-
-
+| B10 | **GND** | Power  | 🔵 |
+| B11 | **GND** | Power  | 🔵 |
+| B12 | **GND** | Power  | 🔵 |
+| B13 | GPIO0  | Output  | ePWM1A |
+| B14 | GPIO1  | Output  | ePWM1B |
+| B15 | GPIO2  | Output  | ePWM2A |
+| B16 | GPIO3  | Output  | ePWM2B |
+| B17 | **GND** | Power  | 🔵 |
+| B18 | NC | Reserved | - |
+| B19 | NC | Reserved | - |
+| B20 | GPIO10 | Output  | ePWM6A |
+| B21 | GPIO11 | Output  | ePWM6B |
+| B22 | **GND** | Power  | 🔵 |
+| B23 | GPIO46  | GPIO  | - |
+| B24 | GPIO25  | GPIO  | - |
+| B25 | GPIO80  | GPIO  | - |
+| B26 | GPIO73  | GPIO  | - |
+| B27 | **GND** | Power  | 🔵 |
+| B28 | GPIO78  | GPIO  | - |
+| B29 | GPIO90  | GPIO  | - |
+| B30 | GPIO91  | GPIO  | - |
+| B31 | GPIO92  | GPIO  | - |
+| B32 | **GND** | Power  | 🔵 |
+| B33 | GPIO60  | GPIO  | - |
+| B34 | GPIO61  | GPIO  | - |
+| B35 | GPIO59  | GPIO  | - |
+| B36 | GPIO58  | GPIO  | - |
+| B37 | GPIO41  | GPIO  | - |
+| B38 | GPIO30  | GPIO  | - |
+| B39 | GPIO35  | GPIO  | - |
+| B40 | GPIO34  | GPIO  | - |
+| B41 | **GND** | Power  | 🔵 |
+| B42 | NC | Reserved | - |
+| B43 | NC | Reserved | - |
+| B44 | NC | Reserved | - |
+| B45 | NC | Reserved | - |
+| B46 | NC | Reserved | - |
+| B47 | NC | Reserved | - |
+| B48 | NC | Reserved | - |
+| B49 | NC | Reserved | - |
+| B50 | **GND** | Power  | 🔵 |
+| B51 | **GND** | Power  | 🔵 |
+| B52 | C0 | AIN  | ADC |
+| B53 | C1 | AIN  | ADC |
+| B54 | C6 | AIN  | ADC |
+| B55 | C5 | AIN  | ADC |
+| B56 | C4 | AIN  | ADC |
+| B57 | C3 | AIN  | ADC |
+| B58 | C2 | AIN  | ADC |
+| B59 | A0 | AIN  | ADC |
+| B60 | **GND** | Power  | 🔵 |
+| B61 | B6 | AIN  | ADC |
+| B62 | B2 | AIN  | ADC |
+| B63 | B7 | AIN  | ADC |
+| B64 | B3 | AIN  | ADC |
+| B65 | A6 | AIN  | ADC |
+| B66 | A10| AIN  | ADC |
+| B67 | NC | Reserved  | - |
+| B68 | A11| AIN  | ADC |
+| B69 | **GND** | Power  | 🔵 |
+| B70 | **GND** | Power  | 🔵 |
+| B71 | NC | Reserved | - |
+| B72 | NC | Reserved | - |
+| B73 | NC | Reserved | - |
+| B74 | NC | Reserved | - |
+| B75 | NC | Reserved | - |
+| B76 | NC | Reserved | - |
+| B77 | NC | Reserved | - |
+| B78 | NC | Reserved | - |
+| B79 | NC | Reserved | - |
+| B80 | NC | Reserved | - |
+| B81 | NC | Reserved | - |
+| B82 | NC | Reserved | - |
 
 </td>
 
@@ -102,44 +143,92 @@ The analog inputs are **not protected** against overvoltage.
 
 <td valign="top">
 
-### Bottom Side
+### Back Side (A)
 
 | Pin | Signal | Function | Peripherals |
 |:-------------:|:------:|:--------:|:-----------:|
-| 2  | GPIO10  | GPIO  | ePWM6A |
-| 4  | GPIO11  | GPIO  | ePWM6B |
-| 6  | GPIO12  | GPIO  | ePWM7A |
-| 8  | GPIO13  | GPIO  | ePWM7B |
-| 10 | GPIO14  | GPIO  | ePWM8A |
-| 12 | GPIO15  | GPIO  | ePWM8B |
-| 14 | **GND** | Power | 🔵 |
-| 16 | GPIO92  | GPIO  | - |
-| 18 | GPIO91  | GPIO  | - |
-| 20 | GPIO61  | GPIO  | - |
-| 22 | GPIO62  | GPIO  | - |
-| 24 | GPIO63  | GPIO  | - |
-| 26 | GPIO64  | GPIO  | - |
-| 28 | GPIO65  | GPIO  | - |
-| 30 | GPIO66  | GPIO  | - |
-| 32 | GPIO60  | GPIO  | - |
-| 34 | GPIO59  | GPIO  | - |
-| 36 | GPIO58  | GPIO  | - |
-| 38 | GPIO41  | GPIO  | - |
-| 40 | **GND** | Power | 🔵 |
-| 42 | C1 | AIN  | ADC |
-| 44 | C6 | AIN  | ADC |
-| 46 | C5 | AIN  | ADC |
-| 48 | C4  | AIN  | ADC |
-| 50 | A3  | AIN  | ADC |
-| 52 | A2  | AIN  | ADC |
-| 54 | A1  | AIN  | ADC / DAC |
-| 56 | A0/DACA | AIN  | ADC |
-| 58 | **GND** | Power | 🔵 |
-| **KEY** | - | Connector key | - |
-| 68 | **GND** | Power | 🔵 |
-| 70 | **GND** | Power | 🔵 |
-| 72 | **GND** | Power | 🔵 |
-| 74 | **GND** | Power | 🔵 |
+| A1  | **3V3 OUT** | Power Out  | 🟢 |
+| A2  | **3V3 OUT** | Power Out  | 🟢 |
+| A3  | **GND** | Power  | 🔵 |
+| A4  | **GND** | Power  | 🔵 |
+| A5  | **Supply**  | Power In | 🔴 |
+| A6  | **Supply**  | Power In | 🔴 |
+| A7  | **GND** | Power  | 🔵 |
+| A8  | **5V OUT**  | Power Out  | 🟢 |
+| A9  | **5V OUT**  | Power Out  | 🟢 |
+| A10 | **GND** | Power  | 🔵 |
+| A11 | **GND** | Power  | 🔵 |
+| A12 | **GND** | Power  | 🔵 |
+| A13 | GPIO4  | Output  | ePWM3A |
+| A14 | NC | Reserved | - |
+| A15 | NC | Reserved | - |
+| A16 | NC | Reserved | - |
+| A17 | **GND** | Power  | 🔵 |
+| A18 | GPIO12 | Output  | ePWM7A |
+| A19 | GPIO13 | Output  | ePWM7B |
+| A20 | GPIO14 | Output  | ePWM8A |
+| A21 | GPIO15 | Output  | ePWM8B |
+| A22 | **GND** | Power  | 🔵 |
+| A23 | GPIO43  | GPIO  | - |
+| A24 | GPIO69  | GPIO  | - |
+| A25 | GPIO70  | GPIO  | - |
+| A26 | GPIO71  | GPIO  | - |
+| A27 | **GND** | Power  | 🔵 |
+| A28 | GPIO89  | GPIO  | - |
+| A29 | GPIO87  | GPIO  | - |
+| A30 | GPIO86  | GPIO  | - |
+| A31 | GPIO85  | GPIO  | - |
+| A32 | **GND** | Power  | 🔵 |
+| A33 | GPIO42  | GPIO  | - |
+| A34 | GPIO47  | GPIO  | - |
+| A35 | GPIO66  | GPIO  | - |
+| A36 | GPIO65  | GPIO  | - |
+| A37 | GPIO64  | GPIO  | - |
+| A38 | GPIO63  | GPIO  | - |
+| A39 | GPIO62  | GPIO  | - |
+| A40 | NC | Reserved | - |
+| A41 | **GND** | Power  | 🔵 |
+| A42 | NC | Reserved | - |
+| A43 | NC | Reserved | - |
+| A44 | NC | Reserved | - |
+| A45 | NC | Reserved | - |
+| A46 | NC | Reserved | - |
+| A47 | NC | Reserved | - |
+| A48 | NC | Reserved | - |
+| A49 | NC | Reserved | - |
+| A50 | **GND** | Power  | 🔵 |
+| A51 | **GND** | Power  | 🔵 |
+| A52 | A5 | AIN  | ADC |
+| A53 | A4 | AIN  | ADC |
+| A54 | A3 | AIN  | ADC |
+| A55 | A2 | AIN  | ADC |
+| A56 | A1 | AIN  | ADC |
+| A57 | A14/B14/C14 | AIN  | ADC |
+| A58 | A15/B15/C15 | AIN  | ADC |
+| A59 | B1/DACC | AIN  | ADC |
+| A60 | **GND** | Power  | 🔵 |
+| A61 | NC | Reserved  | - |
+| A62 | NC | Reserved  | - |
+| A63 | NC | Reserved  | - |
+| A64 | NC | Reserved  | - |
+| A65 | NC | Reserved  | - |
+| A66 | NC | Reserved  | - |
+| A67 | NC | Reserved  | - |
+| A68 | NC | Reserved  | - |
+| A69 | **GND** | Power  | 🔵 |
+| A70 | **GND** | Power  | 🔵 |
+| A71 | NC | Reserved | - |
+| A72 | NC | Reserved | - |
+| A73 | NC | Reserved | - |
+| A74 | NC | Reserved | - |
+| A75 | NC | Reserved | - |
+| A76 | NC | Reserved | - |
+| A77 | NC | Reserved | - |
+| A78 | NC | Reserved | - |
+| A79 | NC | Reserved | - |
+| A80 | NC | Reserved | - |
+| A81 | NC | Reserved | - |
+| A82 | NC | Reserved | - |
 
 </td>
 </tr>
