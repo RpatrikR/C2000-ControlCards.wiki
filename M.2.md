@@ -16,13 +16,28 @@ Card is assembled with HTQFP-100 package (PZP)
 - 35x GPIO
 - 16x Analog inputs
 - On-Board precision **3.0V** reference
+- All analog inputs include a **100 Ω / 1 nF RC low-pass (bucket) filter**.
 
-## Power requirements
-- Board requires supply voltage 3.3V ± 5%
-- Recommended power supply current: **≥ 500 mA**
-- It is recommended to place a **100 nF ceramic decoupling capacitor** as close as possible to the board connector.
+## Electrical Characteristics
+- Supply voltage **3.3V**
 - Logic voltage level: **3.3 V**
 - Analog voltage level **3.0V**
+
+## Carrier board requirements
+
+The carrier board **must**:
+- Provide a regulated **3.3 V ±5%** power supply
+- Be capable of supplying at least **500 mA** @ 3.3V
+- Provide sufficient power supply decoupling close to the board connector
+- Ensure that the voltage on any analog input **never exceeds 3.3 V (absolute maximum rating)**
+- Ensure that all I/O signals remain within the specified operating and absolute maximum ratings
+
+## ⚠️ Warning
+
+The analog inputs are **not protected** against overvoltage.
+- Absolute maximum input voltage: **3.3 V**
+- Exceeding this voltage may cause **permanent damage** to the DSP.
+- The carrier board **must implement appropriate protection circuitry**
 
 ## Control Card Pinout
 
