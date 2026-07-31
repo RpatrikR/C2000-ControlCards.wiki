@@ -22,7 +22,7 @@ Card is assembled with HTQFP-100 package (PZP)
 
 ### Top Side 
 
-| Connector Pin | Signal | Function | Peripherals |
+| Pin | Signal | Function | Peripherals |
 |:-------------:|:------:|:--------:|:-----------:|
 | 1  | GPIO4   | GPIO  | ePWM3A |
 | 3  | GPIO3   | GPIO  | ePWM2B |
@@ -70,7 +70,7 @@ Card is assembled with HTQFP-100 package (PZP)
 
 ### Bottom Side
 
-| Connector Pin | Signal | Function | Peripherals |
+| Pin | Signal | Function | Peripherals |
 |:-------------:|:------:|:--------:|:-----------:|
 | 2  | GPIO10  | GPIO  | ePWM6A |
 | 4  | GPIO11  | GPIO  | ePWM6B |
