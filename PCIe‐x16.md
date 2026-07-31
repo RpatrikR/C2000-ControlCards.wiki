@@ -16,7 +16,7 @@ Card is assembled with HTQFP-100 package (PZP)
 - Compact size (84.5mm x 42.5mm)
 - 42x GPIO
 - 24x Analog inputs
-  - On-Board precision **3.0V** reference
+  - Onboard precision **3.0V** reference
   - All analog inputs include a **100 Ω / 1 nF RC low-pass (bucket) filter**.
 - On-board power supply for DSP and peripherals.
   - Input voltage **6 - 15V**
@@ -26,6 +26,7 @@ Card is assembled with HTQFP-100 package (PZP)
 - 11x Dedicated ePWM outputs
   - Buffered outputs
   - Selectable output voltage (3V3 or 5V)
+- Onboard CANBug support
 
 ## Electrical Characteristics
 - Supply voltage **6 - 15V**
