@@ -38,6 +38,8 @@ Card is assembled with HTQFP-100 package (PZP)
 - Provide sufficient power supply decoupling close to the board connector
 - Ensure that the voltage on any analog input **never exceeds 3.3 V (absolute maximum rating)**
 - Ensure that all I/O signals remain within the specified operating and absolute maximum ratings
+- The carrier board must provide external pull-up or pull-down resistors for GPIO signals as required by the application. 
+No pull-up or pull-down resistors are provided on the control card.
 
 ## ⚠️ Warning
 
