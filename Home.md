@@ -9,8 +9,6 @@ The **C2000 Control Cards** project provides a family of compact control cards b
 - [M.2 (2260) Control Card](M.2)
 - [PCIe x16 Control Card](PCIe‐x16)
 
-## Resources
-
 
 ## Downloads
 - 📐 [STEP models (.zip)](https://github.com/RpatrikR/C2000-ControlCards/blob/5003c34094322de7de74f2b22e7279711121f91b/downloads/3dmodels.zip)
