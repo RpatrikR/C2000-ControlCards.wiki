@@ -41,6 +41,8 @@ The analog inputs are **not protected** against overvoltage.
 - Exceeding this voltage may cause **permanent damage** to the DSP.
 - The carrier board **must implement appropriate protection circuitry**
 
+This ControlCard uses the M.2 connector ONLY as a mechanical interface. M.2 communication is NOT supported.
+
 ## 🧰Recomended Components
 
 ### M.2 Connector
