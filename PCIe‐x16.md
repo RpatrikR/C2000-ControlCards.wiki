@@ -75,7 +75,7 @@ The analog inputs are **not protected** against overvoltage.
 | B8  | **5V OUT**  | Power Out  | 🟢 |
 | B9  | **5V OUT**  | Power Out  | 🟢 |
 | B10 | **GND** | Power  | 🔵 |
-| B11 | **GND** | Power  | 🔵 |
+| B11 | xRSn | Reset  | 🟡 |
 | B12 | **GND** | Power  | 🔵 |
 | B13 | GPIO0  | Output  | ePWM1A |
 | B14 | GPIO1  | Output  | ePWM1B |
