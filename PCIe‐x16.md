@@ -44,6 +44,13 @@ The analog inputs are **not protected** against overvoltage.
 - Exceeding this voltage may cause **permanent damage** to the DSP.
 - The carrier board **must implement appropriate protection circuitry**
 
+## Recomended Components
+
+### Programming
+| Component | Manufacturer | Part Number |
+|-----------|:------------:|-------------|
+|Tag-Connect 2050| Tag-Connect|[TC2050-IDC](https://www.tag-connect.com/product/tc2050-idc-tag-connect-2050-idc)|
+
 ## Control Card Pinout
 
 <table>
