@@ -48,6 +48,8 @@ The analog inputs are **not protected** against overvoltage.
 - Exceeding this voltage may cause **permanent damage** to the DSP.
 - The carrier board **must implement appropriate protection circuitry**
 
+This ControlCard uses the PCIe x16 connector ONLY as a mechanical interface. PCI Express communication is NOT supported.
+
 ## 🧰Recomended Components
 
 ### Programming
