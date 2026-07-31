@@ -1,6 +1,6 @@
 # C2000 PCIe x16 Control Card
 
-## Overview
+## 📖Overview
 
 High-performance control card with TMS320F28P650SK6 or TMS320F28P650DK6
 
@@ -9,7 +9,7 @@ Card is assembled with HTQFP-100 package (PZP)
 ![TopRender](https://github.com/RpatrikR/C2000-ControlCards/blob/main/docs/images/PCIe-x16/TopRender.png)
 
 
-## Features
+## ✨Features
 
 - 6-Layer PCB
 - Custom PCIe x16 interface
@@ -28,12 +28,12 @@ Card is assembled with HTQFP-100 package (PZP)
   - Selectable output voltage (3V3 or 5V)
 - Onboard CANBug support
 
-## Electrical Characteristics
+## ⚡Electrical Characteristics
 - Supply voltage **6 - 15V**
 - Logic voltage level: **3.3 V**
 - Analog voltage level **3.0V**
 
-## Carrier board requirements
+## 📋Carrier board requirements
 - Provide power supply in range of **6 - 15V**
 - Be capable of supplying at least **3W**
 - Provide sufficient power supply decoupling close to the board connector
@@ -48,14 +48,14 @@ The analog inputs are **not protected** against overvoltage.
 - Exceeding this voltage may cause **permanent damage** to the DSP.
 - The carrier board **must implement appropriate protection circuitry**
 
-## Recomended Components
+## 🧰Recomended Components
 
 ### Programming
 | Component | Manufacturer | Part Number |
 |-----------|:------------:|-------------|
 |Tag-Connect 2050| Tag-Connect|[TC2050-IDC](https://www.tag-connect.com/product/tc2050-idc-tag-connect-2050-idc)|
 
-## Control Card Pinout
+## 📌Control Card Pinout
 
 <table>
 <tr>
