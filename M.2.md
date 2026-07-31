@@ -12,7 +12,17 @@ Card is assembled with HTQFP-100 package (PZP)
 
 - 6-Layer PCB
 - Custom M.2 interface
-- Compact format 2260
+- Compact format 2260 (22mm x 60mm)
+- 35x GPIO
+- 16x Analog inputs
+- On-Board precision **3.0V** reference
+
+## Power requirements
+- Board requires supply voltage 3.3V ± 5%
+- Recommended power supply current: **≥ 500 mA**
+- It is recommended to place a **100 nF ceramic decoupling capacitor** as close as possible to the board connector.
+- Logic voltage level: **3.3 V**
+- Analog voltage level **3.0V**
 
 ## Control Card Pinout
 
