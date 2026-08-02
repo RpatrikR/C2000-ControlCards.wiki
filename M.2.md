@@ -46,13 +46,14 @@ This ControlCard uses the M.2 connector ONLY as a mechanical interface. M.2 comm
 ### M.2 Connector
 | Component | Manufacturer | Part Number |
 |----------|:------------:|-------------|
-| M.2 Socket (Key M, 67-pin) | Amphenol | [MDT275M02001](https://www.mouser.sk/en/ProductDetail/Amphenol-FCI/MDT275M02001?qs=lrCDz5EUXIa69GdSlBLTlg%3D%3D) |
-| M.2 Socket (Key M, 67-pin) | LOTES | [APCI0146-P001A](https://jlcpcb.com/partdetail/LOTES-APCI0146P001A/C841645)|
+| M.2 Socket (Key M, 67-pin) | Amphenol | [MDT420M02001](https://www.mouser.sk/en/ProductDetail/Amphenol-FCI/MDT420M02001?qs=lrCDz5EUXIb08Ch1%2FSIr6A%3D%3D) |
+| M.2 Socket (Key M, 67-pin) | Lian Xin Technology | [APCI0107-P001A](https://jlcpcb.com/partdetail/Lian_XinTechnology-APCI0107P001A/C7498140)|
 
 ### Threaded Standoff
 | Component | Manufacturer | Part Number |
-|----------|:------------:|-------------|
-|M2 Connector Standoff| Amphenol| [MDT420STD001](https://www.mouser.sk/en/ProductDetail/Amphenol-FCI/MDT420STD001?qs=f0XwdVL6WurAzera5DKYMQ%3D%3D)|
+|-----------|:------------:|-------------|
+|M2 Connector Standoff| Amphenol| [MDT420STD001](https://www.mouser.sk/en/ProductDetail/Amphenol-FCI/MDT420STD001?qs=f0XwdVL6WurAzera5DKYMQ%3D%3D)| MDT275M02001 |
+
 
 ### Programming
 | Component | Manufacturer | Part Number |
