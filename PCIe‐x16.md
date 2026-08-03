@@ -70,6 +70,8 @@ The control card includes an **BOOT DIP switch (SW2)** that allows selection of 
 
 ## 📌Control Card Pinout
 
+Refer to Datasheet for alternative pin functions
+
 <table>
 <tr>
 <td valign="top">
@@ -90,15 +92,15 @@ The control card includes an **BOOT DIP switch (SW2)** that allows selection of 
 | B10 | **GND** | Power  | 🔵 |
 | B11 | xRSn | Reset  | 🟡 |
 | B12 | **GND** | Power  | 🔵 |
-| B13 | GPIO0  | Output  | ePWM1A |
-| B14 | GPIO1  | Output  | ePWM1B |
-| B15 | GPIO2  | Output  | ePWM2A |
-| B16 | GPIO3  | Output  | ePWM2B |
+| B13 | GPIO0  | Output  | 🟨ePWM1A |
+| B14 | GPIO1  | Output  | 🟨ePWM1B |
+| B15 | GPIO2  | Output  | 🟨ePWM2A |
+| B16 | GPIO3  | Output  | 🟨ePWM2B |
 | B17 | **GND** | Power  | 🔵 |
 | B18 | NC | Reserved | - |
 | B19 | NC | Reserved | - |
-| B20 | GPIO10 | Output  | ePWM6A |
-| B21 | GPIO11 | Output  | ePWM6B |
+| B20 | GPIO10 | Output  | 🟨ePWM6A |
+| B21 | GPIO11 | Output  | 🟨ePWM6B |
 | B22 | **GND** | Power  | 🔵 |
 | B23 | GPIO46  | GPIO  | - |
 | B24 | GPIO25  | GPIO  | - |
@@ -107,13 +109,13 @@ The control card includes an **BOOT DIP switch (SW2)** that allows selection of 
 | B27 | **GND** | Power  | 🔵 |
 | B28 | GPIO78  | GPIO  | - |
 | B29 | GPIO90  | GPIO  | - |
-| B30 | GPIO91  | GPIO  | - |
-| B31 | GPIO92  | GPIO  | - |
+| B30 | GPIO91  | GPIO  | I2CA_SDA |
+| B31 | GPIO92  | GPIO  | I2CA_SCL |
 | B32 | **GND** | Power  | 🔵 |
 | B33 | GPIO60  | GPIO  | - |
 | B34 | GPIO61  | GPIO  | - |
-| B35 | GPIO59  | GPIO  | - |
-| B36 | GPIO58  | GPIO  | - |
+| B35 | GPIO59  | GPIO  | CANA_TX |
+| B36 | GPIO58  | GPIO  | CANA_RX |
 | B37 | GPIO41  | GPIO  | - |
 | B38 | GPIO30  | GPIO  | - |
 | B39 | GPIO35  | GPIO  | - |
@@ -183,33 +185,33 @@ The control card includes an **BOOT DIP switch (SW2)** that allows selection of 
 | A10 | **GND** | Power  | 🔵 |
 | A11 | **GND** | Power  | 🔵 |
 | A12 | **GND** | Power  | 🔵 |
-| A13 | GPIO4  | Output  | ePWM3A |
+| A13 | GPIO4  | Output  | 🟨ePWM3A |
 | A14 | NC | Reserved | - |
 | A15 | NC | Reserved | - |
 | A16 | NC | Reserved | - |
 | A17 | **GND** | Power  | 🔵 |
-| A18 | GPIO12 | Output  | ePWM7A |
-| A19 | GPIO13 | Output  | ePWM7B |
-| A20 | GPIO14 | Output  | ePWM8A |
-| A21 | GPIO15 | Output  | ePWM8B |
+| A18 | GPIO12 | Output  | 🟨ePWM7A |
+| A19 | GPIO13 | Output  | 🟨ePWM7B |
+| A20 | GPIO14 | Output  | 🟨ePWM8A |
+| A21 | GPIO15 | Output  | 🟨ePWM8B |
 | A22 | **GND** | Power  | 🔵 |
 | A23 | GPIO43  | GPIO  | - |
 | A24 | GPIO69  | GPIO  | - |
-| A25 | GPIO70  | GPIO  | - |
-| A26 | GPIO71  | GPIO  | - |
+| A25 | GPIO70  | GPIO  | SCIB_Tx |
+| A26 | GPIO71  | GPIO  | SCIB_Rx |
 | A27 | **GND** | Power  | 🔵 |
 | A28 | GPIO89  | GPIO  | - |
 | A29 | GPIO87  | GPIO  | - |
-| A30 | GPIO86  | GPIO  | - |
-| A31 | GPIO85  | GPIO  | - |
+| A30 | GPIO86  | GPIO  | ePWM13B |
+| A31 | GPIO85  | GPIO  | ePWM13A |
 | A32 | **GND** | Power  | 🔵 |
 | A33 | GPIO42  | GPIO  | - |
 | A34 | GPIO47  | GPIO  | - |
 | A35 | GPIO66  | GPIO  | - |
-| A36 | GPIO65  | GPIO  | - |
-| A37 | GPIO64  | GPIO  | - |
-| A38 | GPIO63  | GPIO  | - |
-| A39 | GPIO62  | GPIO  | - |
+| A36 | GPIO65  | GPIO  | eQEP_3I |
+| A37 | GPIO64  | GPIO  | eQEP_3S |
+| A38 | GPIO63  | GPIO  | eQEP_3B |
+| A39 | GPIO62  | GPIO  | eQEP_3A |
 | A40 | NC | Reserved | - |
 | A41 | **GND** | Power  | 🔵 |
 | A42 | NC | Reserved | - |
@@ -258,5 +260,14 @@ The control card includes an **BOOT DIP switch (SW2)** that allows selection of 
 </tr>
 </table>
 
+# 🏷️ Releases & Errata
+This section contains hardware revisions, known issues, and design changes.
+
+## Hardware Revision v1.0
+- Release Date: 3.8.2026
+- Known issues
+   - None yet
+- Known limitations
+   - Support for 16-bit ADC mode is not guaranteed
 
  
