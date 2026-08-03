@@ -77,6 +77,7 @@ The control card includes an **BOOT DIP switch (SW2)** that allows selection of 
 ## 📌Control Card Pinout
 
 ### Refer to Datasheet for alternative pin functions
+
 <table>
 <tr>
 <td valign="top">
