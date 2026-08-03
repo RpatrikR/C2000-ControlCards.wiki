@@ -126,6 +126,7 @@ The control card includes an **BOOT DIP switch (SW2)** that allows selection of 
 </td>
 <td width="40"></td>
 <td valign="top">
+
 ### Bottom Side
 
 | Pin | Signal | Function | Peripherals |
