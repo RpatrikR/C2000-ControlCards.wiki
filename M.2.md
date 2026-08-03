@@ -1,19 +1,19 @@
 # C2000 M.2 Control Card 
 
-## 📖Overview
+## 📖 Overview
 
 High-performance control card with TMS320F28P650SK6 or TMS320F28P650DK6. Card is assembled with HTQFP-100 package
 
 ![TopRender](https://github.com/RpatrikR/C2000-ControlCards/blob/main/docs/images/M.2/TopRender.png)
 
-## ✨Features
+## ✨ Features
 
 - 6-Layer PCB
 - Custom M.2 interface
 - Compact format 2260 (22mm x 60mm)
 - 35x GPIO
 - 16x Analog inputs
-  - On-Board precision **3.0V** reference
+  - On-Board precision **3.0V 0.05%** reference
   - All analog inputs include a **100 Ω / 1 nF RC low-pass (bucket) filter**.
 
 ## ⚡Electrical Characteristics
@@ -41,7 +41,7 @@ The analog inputs are **not protected** against overvoltage.
 
 This ControlCard uses the M.2 connector ONLY as a mechanical interface. M.2 communication is NOT supported.
 
-## 🧰Recomended Components
+## 🧰 Recomended Components
 
 ### M.2 Connector
 | Component | Manufacturer | Part Number |
@@ -76,6 +76,7 @@ The control card includes an **BOOT DIP switch (SW2)** that allows selection of 
 
 ## 📌Control Card Pinout
 
+### Refer to Datasheet for alternative pin functions
 <table>
 <tr>
 <td valign="top">
@@ -91,18 +92,18 @@ The control card includes an **BOOT DIP switch (SW2)** that allows selection of 
 | 9  | GPIO0   | GPIO  | ePWM1A |
 | 11 | **GND** | Power | 🔵 |
 | 13 | **GND** | Power | 🔵 |
-| 15 | GPIO86  | GPIO  | - |
-| 17 | GPIO85  | GPIO  | - |
+| 15 | GPIO86  | GPIO  | ePWM13B |
+| 17 | GPIO85  | GPIO  | ePWM13A |
 | 19 | GPIO25  | GPIO  | - |
 | 21 | GPIO80  | GPIO  | - |
 | 23 | GPIO78  | GPIO  | - |
 | 25 | GPIO73  | GPIO  | - |
-| 27 | GPIO71  | GPIO  | - |
-| 29 | GPIO70  | GPIO  | - |
+| 27 | GPIO71  | GPIO  | SCIB_Rx |
+| 29 | GPIO70  | GPIO  | SCIB_Tx |
 | 31 | GPIO47  | GPIO  | - |
-| 33 | GPIO42  | GPIO  | - |
+| 33 | GPIO42  | GPIO  | I2CA_SDA |
 | 35 | GPIO69  | GPIO  | - |
-| 37 | GPIO43  | GPIO  | - |
+| 37 | GPIO43  | GPIO  | I2CA_SCL |
 | 39 | **GND** | Power | 🔵 |
 | 41 | A14/B14/C14 | AIN  | ADC |
 | 43 | A15/B15/C15 | AIN  | ADC |
@@ -123,11 +124,8 @@ The control card includes an **BOOT DIP switch (SW2)** that allows selection of 
 
 
 </td>
-
 <td width="40"></td>
-
 <td valign="top">
-
 ### Bottom Side
 
 | Pin | Signal | Function | Peripherals |
@@ -139,17 +137,17 @@ The control card includes an **BOOT DIP switch (SW2)** that allows selection of 
 | 10 | GPIO14  | GPIO  | ePWM8A |
 | 12 | GPIO15  | GPIO  | ePWM8B |
 | 14 | **GND** | Power | 🔵 |
-| 16 | GPIO92  | GPIO  | - |
-| 18 | GPIO91  | GPIO  | - |
-| 20 | GPIO61  | GPIO  | - |
-| 22 | GPIO62  | GPIO  | - |
-| 24 | GPIO63  | GPIO  | - |
-| 26 | GPIO64  | GPIO  | - |
-| 28 | GPIO65  | GPIO  | - |
+| 16 | GPIO92  | GPIO  | I2CA_SCL |
+| 18 | GPIO91  | GPIO  | I2CA_SDA |
+| 20 | GPIO61  | GPIO  | CANA_RX |
+| 22 | GPIO62  | GPIO  | eQEP_3A |
+| 24 | GPIO63  | GPIO  | eQEP_3B |
+| 26 | GPIO64  | GPIO  | eQEP_3S |
+| 28 | GPIO65  | GPIO  | eQEP_3I |
 | 30 | GPIO66  | GPIO  | - |
 | 32 | GPIO60  | GPIO  | - |
-| 34 | GPIO59  | GPIO  | - |
-| 36 | GPIO58  | GPIO  | - |
+| 34 | GPIO59  | GPIO  | CANA_TX |
+| 36 | GPIO58  | GPIO  | CANA_RX |
 | 38 | GPIO41  | GPIO  | - |
 | 40 | **GND** | Power | 🔵 |
 | 42 | C1 | AIN  | ADC |
@@ -158,16 +156,24 @@ The control card includes an **BOOT DIP switch (SW2)** that allows selection of 
 | 48 | C4  | AIN  | ADC |
 | 50 | A3  | AIN  | ADC |
 | 52 | A2  | AIN  | ADC |
-| 54 | A1  | AIN  | ADC / DAC |
-| 56 | A0/DACA | AIN  | ADC |
+| 54 | A1  | AIN  | ADC |
+| 56 | A0/DACA | AIN  | ADC / DAC |
 | 58 | **GND** | Power | 🔵 |
 | **KEY** | - | Connector key | - |
 | 68 | **GND** | Power | 🔵 |
 | 70 | **GND** | Power | 🔵 |
 | 72 | **GND** | Power | 🔵 |
 | 74 | **GND** | Power | 🔵 |
-
 </td>
 </tr>
 </table>
+
+# 🏷️ Releases & Errata
+This section contains hardware revisions, known issues, and design changes.
+
+## Hardware Revision v1.0
+- Release Date: 3.8.2026
+- Known issues
+   - None yet
+
 
