@@ -68,7 +68,7 @@ The control card includes an **BOOT DIP switch (SW2)** that allows selection of 
 
 ### DIP Switch Configuration
 
-| SW1 | SW2 |     Boot Mode   | Description |
+|  1  |  2  |     Boot Mode   | Description |
 |:---:|:---:|:---------------:|:-----------:|
 | OFF | OFF | Flash / USB     | Boot from internal Flash memory *(default)* |
 | OFF | ON  | CAN             | Boot from CAN Interface |
