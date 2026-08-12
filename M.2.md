@@ -12,8 +12,8 @@ High-performance control card with TMS320F28P650SK6 or TMS320F28P650DK6. Card is
 - Custom M.2 interface
 - Compact format 2260 (22mm x 60mm)
 - 35x GPIO
-- 16x Analog inputs
-  - On-Board precision **3.0V 0.05%** reference
+- 15x Analog inputs
+  - On-Board precision **3.0V 0.1%** reference
   - All analog inputs include a **100 Ω / 1 nF RC low-pass (bucket) filter**.
 
 ## ⚡Electrical Characteristics
@@ -29,6 +29,7 @@ The carrier board **must**:
 - Provide sufficient power supply decoupling close to the board connector
 - Ensure that the voltage on any analog input **never exceeds 3.3 V (absolute maximum rating)**
 - Ensure that all I/O signals remain within the specified operating and absolute maximum ratings
+- Buffer the REF_3V0 signal from the Control Board before using it as a reference for other circuits.
 - The carrier board **must provide external pull-up or pull-down resistors** for GPIO signals as required by the application. 
 No pull-up or pull-down resistors are provided on the control card.
 
@@ -152,7 +153,7 @@ Refer to Datasheet for alternative pin functions
 | 36 | GPIO58  | GPIO  | CANA_RX |
 | 38 | GPIO41  | GPIO  | - |
 | 40 | **GND** | Power | 🔵 |
-| 42 | C1 | AIN  | ADC |
+| 42 | REF_3V0 | OUT  | VREF |
 | 44 | C6 | AIN  | ADC |
 | 46 | C5 | AIN  | ADC |
 | 48 | C4  | AIN  | ADC |
