@@ -46,8 +46,8 @@ This ControlCard uses the M.2 connector ONLY as a mechanical interface. M.2 comm
 ### M.2 Connector
 | Component | Manufacturer | Part Number |
 |----------|:------------:|-------------|
-| M.2 Socket (Key M, 67-pin) | Amphenol | [MDT420M02001](https://www.mouser.sk/en/ProductDetail/Amphenol-FCI/MDT420M02001?qs=lrCDz5EUXIb08Ch1%2FSIr6A%3D%3D) |
-| M.2 Socket (Key M, 67-pin) | Lian Xin Technology | [APCI0107-P001A](https://jlcpcb.com/partdetail/Lian_XinTechnology-APCI0107P001A/C7498140)|
+| M.2 Socket (Key M, 75-pin) | Amphenol | [MDT420M02001](https://www.mouser.sk/en/ProductDetail/Amphenol-FCI/MDT420M02001?qs=lrCDz5EUXIb08Ch1%2FSIr6A%3D%3D) |
+| M.2 Socket (Key M, 75-pin) | Lian Xin Technology | [APCI0107-P001A](https://jlcpcb.com/partdetail/Lian_XinTechnology-APCI0107P001A/C7498140)|
 
 ### Threaded Standoff
 | Component | Manufacturer | Part Number |
