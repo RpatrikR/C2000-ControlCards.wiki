@@ -46,6 +46,10 @@ The analog inputs are **not protected** against overvoltage.
 - Exceeding this voltage may cause **permanent damage** to the DSP.
 - The carrier board **must implement appropriate protection circuitry**
 
+The following GPIOs are intended for output only. The carrier board must not drive these pins externally:
+- GPIO0 through GPIO4
+- GPIO10 through GPIO15
+
 This ControlCard uses the PCIe x16 connector ONLY as a mechanical interface. PCI Express communication is NOT supported.
 
 ## 🧰Recomended Components
