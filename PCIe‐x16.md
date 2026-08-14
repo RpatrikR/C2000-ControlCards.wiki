@@ -21,7 +21,7 @@ High-performance control card with TMS320F28P650SK6 or TMS320F28P650DK6. Card is
 - Auxiliary power outputs available on the connector:
   - **3.3 V / 200 mA**
   - **5.0 V / 200 mA**
-- 11x Dedicated ePWM outputs
+- 11x Dedicated ePWM-only outputs
   - Buffered outputs
   - Selectable output voltage (3V3 or 5V)
 - Onboard CANBug support
@@ -233,7 +233,7 @@ Refer to Datasheet for alternative pin functions
 | A58 | A15/B15/C15 | AIN  | ADC |
 | A59 | B1/DACC | AIN  | ADC |
 | A60 | **GND** | Power  | 🔵 |
-| A61 | NC | Reserved  | - |
+| A61 | REF_3V0 | OUT  | VREF |
 | A62 | NC | Reserved  | - |
 | A63 | NC | Reserved  | - |
 | A64 | NC | Reserved  | - |
