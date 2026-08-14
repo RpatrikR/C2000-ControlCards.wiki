@@ -42,7 +42,7 @@ The analog inputs are **not protected** against overvoltage.
 
 This ControlCard uses the M.2 connector ONLY as a mechanical interface. M.2 communication is NOT supported.
 
-## 🧰 Recomended Components
+## 🧰 Recommended Components
 
 ### M.2 Connector
 | Component | Manufacturer | Part Number |
@@ -142,7 +142,7 @@ Refer to Datasheet for alternative pin functions
 | 14 | **GND** | Power | 🔵 |
 | 16 | GPIO92  | GPIO  | I2CA_SCL |
 | 18 | GPIO91  | GPIO  | I2CA_SDA |
-| 20 | GPIO61  | GPIO  | CANA_RX |
+| 20 | GPIO61  | GPIO  | - |
 | 22 | GPIO62  | GPIO  | eQEP_3A |
 | 24 | GPIO63  | GPIO  | eQEP_3B |
 | 26 | GPIO64  | GPIO  | eQEP_3S |
