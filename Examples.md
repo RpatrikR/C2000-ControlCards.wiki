@@ -4,7 +4,7 @@ This section contains example code and basic software projects designed to help 
 
 The examples provide a starting point for development and demonstrate basic functionality of the control cards, peripherals, and available interfaces.
 
-## M.2 Examples (TMS320F28P65x)
+## 🔌M.2 Examples (TMS320F28P65x)
 
 Example projects and source code for development using the **M.2 Control Card**.
 
@@ -13,7 +13,7 @@ Example projects and source code for development using the **M.2 Control Card**.
 - 📈**ADC**
 - ⚡**PWM**
 
-## PCIe-x16 Examples (TMS320F28P65x)
+## 🔗PCIe-x16 Examples (TMS320F28P65x)
 
 - 👋**Hello World**
 - 📈**ADC**
