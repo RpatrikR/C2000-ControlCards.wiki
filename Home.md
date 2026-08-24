@@ -12,7 +12,7 @@ By standardizing the control interface, the project also facilitates rapid proto
 
 ## 📦Available Boards
 
-- [M.2 (2260) Control Card](M.2)
+- [M.2 (2260) Control Card](M.2 (P650xK6))
 - [PCIe x16 Control Card](PCIe‐x16)
 
 ***
