@@ -15,6 +15,7 @@ High-performance control card with TMS320F28P650SK6 or TMS320F28P650DK6. Card is
 - 15x Analog inputs
   - On-Board precision **3.0V 0.1%** reference
   - All analog inputs include a **100 Ω / 1 nF RC low-pass (bucket) filter**.
+- On Board Status(STS) LED on GPIO200
 
 ## ⚡Electrical Characteristics
 - Supply voltage **3.3V**
