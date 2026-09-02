@@ -171,7 +171,7 @@ Refer to Datasheet for alternative pin functions
 </tr>
 </table>
 
-# 🏷️ Releases & Errata
+## 🏷️ Releases & Errata
 This section contains hardware revisions, known issues, and design changes.
 
 ## Hardware Revision v1.0
@@ -179,7 +179,7 @@ This section contains hardware revisions, known issues, and design changes.
 - Known issues
    - None yet
 
-# 🛠️ Development
+## 🛠️ Development
 
 ## C2000 M.2 Test Carrier Board for P650xK6
 
