@@ -10,12 +10,16 @@ The C2000 ControlCards project was developed at the Department of Mechatronics a
 By standardizing the control interface, the project also facilitates rapid prototyping, evaluation of different C2000 microcontrollers, and collaboration between developers using a common hardware ecosystem.
 ***
 
-## 📦Available Boards
+## 📦Available Control Cards
 
 - [M.2 (2260) Control Card with P650xK6 DSP](M.2(P650xK6))
 - [PCIe x16 Control Card with P650xK6 DSP](PCIe‐x16(P650xK6))
 
 ***
+
+## Available Test Carrier Boards
+
+- [M.2 (2260) Test Carrier Board for P650xK6 DSPs](M.2(Test_P650xK6))
 
 ## 🚀Quick Start
 
