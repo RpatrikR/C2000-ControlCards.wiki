@@ -179,4 +179,22 @@ This section contains hardware revisions, known issues, and design changes.
 - Known issues
    - None yet
 
+# 🛠️ Development
+
+## C2000 M.2 Test Carrier Board for P650xK6
+
+![TopRender](https://github.com/RpatrikR/C2000-ControlCards/blob/main/docs/images/Carriers/M.2_P650xK6/TopRender.png)
+
+The C2000 M.2 Test Carrier Board is a development and testing carrier board for the P650xK6 M.2 Control Card. It provides direct access to the Control Card I/O through standard 2.54 mm pin headers, allowing the P650xK6 to be easily connected to external hardware and test equipment.
+
+Main features:
+
+- M.2 interface for the P650xK6 Control Card
+- Breakout of GPIO and peripheral signals
+- Standard 2.54 mm pin headers
+- 3.3 V and GND connections
+- Access to the Control Card interfaces for development and testing
+- Intended for firmware development, hardware testing and prototyping
+
+
 
