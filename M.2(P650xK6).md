@@ -181,7 +181,7 @@ This section contains hardware revisions, known issues, and design changes.
 
 ## 🛠️ Development
 
-## C2000 M.2 Test Carrier Board for P650xK6
+### C2000 M.2 Test Carrier Board for P650xK6
 
 ![TopRender](https://github.com/RpatrikR/C2000-ControlCards/blob/main/docs/images/Carriers/M.2_P650xK6/TopRender.png)
 
