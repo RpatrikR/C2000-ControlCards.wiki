@@ -17,10 +17,6 @@ By standardizing the control interface, the project also facilitates rapid proto
 
 ***
 
-## Available Test Carrier Boards
-
-- [M.2 (2260) Test Carrier Board for P650xK6 DSPs](Test_Carrier_M.2(P650xK6))
-
 ## 🚀Quick Start
 
 1. Select the appropriate ControlCard
