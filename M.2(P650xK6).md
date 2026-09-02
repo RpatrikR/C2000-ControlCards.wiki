@@ -174,7 +174,7 @@ Refer to Datasheet for alternative pin functions
 ## 🏷️ Releases & Errata
 This section contains hardware revisions, known issues, and design changes.
 
-## Hardware Revision v1.0
+### Hardware Revision v1.0
 - Release Date: 3.8.2026
 - Known issues
    - None yet
