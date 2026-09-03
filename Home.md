@@ -1,8 +1,16 @@
 ***
 
-# C2000 Control Cards
 
-Welcome to the official documentation page.
+<div align="center">
+
+  # C2000 Control Cards
+
+  Welcome to the official documentation page.
+
+</div>
+
+
+![MainLogo](https://github.com/RpatrikR/C2000-ControlCards/blob/main/docs/images/MainLogo.png)
 
 ***
 ## 🎯 Project Goals
