@@ -42,3 +42,9 @@ By standardizing the control interface, the project also facilitates rapid proto
 - 🧩 [KiCad Symbols (.kicad_sym)](https://github.com/RpatrikR/C2000-ControlCards/blob/4750add656535db8899f26d4b40a2d8936ad47ab/downloads/symbols/!C2000_ControlCards.kicad_sym)
 - 🦶 [KiCad Footprints (.pretty)](https://github.com/RpatrikR/C2000-ControlCards/tree/main/downloads/footprints)
 ***
+
+## 👥Authors & Contributors
+- Patrik Resutík
+- Jozef Šedo
+- Michal Praženica
+
