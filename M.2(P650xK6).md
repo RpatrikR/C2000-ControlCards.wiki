@@ -176,9 +176,9 @@ Refer to Datasheet for alternative pin functions
 This section contains hardware revisions, known issues, and design changes.
 
 ### Hardware Revision v1.0
-- Release Date: 3.8.2026
+- Release Date: 1.9.2026
 - Known issues
-   - None yet
+   - Manufactured with OSP finish instead of ENIG, this version is not recommended for repeated insertion into the M.2 connector
 
 ## 🛠️ Development
 
