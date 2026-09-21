@@ -197,5 +197,22 @@ Main features:
 - Access to the Control Card interfaces for development and testing
 - Intended for firmware development, hardware testing and prototyping
 
+### C2000 M.2 RTBOX Interface Adapter for P650xK6
+
+![TopRender](https://github.com/RpatrikR/C2000-ControlCards/blob/main/docs/images/Carriers/M.2_P650xK6_RTBOX/TopRender.png)
+
+The RT Box M.2 Adapter Board is an interface board designed to connect the P650xK6 M.2 Control Card to the RT Box LaunchPad Interface. It converts the M.2 connector signals of the Control Card into a standard header interface compatible with the RT Box hardware, providing direct access to the Control Card I/O for development and testing.
+
+Main features:
+
+- M.2 interface for the P650xK6 Control Card
+- Signal breakout from the M.2 interface to standard pin headers
+- Header layout compatible with the RT Box LaunchPad Interface
+- Direct access to GPIO and peripheral signals
+- 3.3 V and GND connections
+- Enables connection of the P650xK6 Control Card to RT Box hardware
+- Intended for firmware development, hardware testing and prototyping
+
+
 
 
