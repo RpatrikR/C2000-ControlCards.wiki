@@ -84,7 +84,7 @@ Refer to Datasheet for alternative pin functions
 <tr>
 <td valign="top">
 
-### Top Side 
+Top Side 
 
 | Pin | Signal | Function | Peripherals |
 |:-------------:|:------:|:--------:|:-----------:|
@@ -130,7 +130,7 @@ Refer to Datasheet for alternative pin functions
 <td width="40"></td>
 <td valign="top">
 
-### Bottom Side
+Bottom Side
 
 | Pin | Signal | Function | Peripherals |
 |:-------------:|:------:|:--------:|:-----------:|
@@ -219,7 +219,7 @@ Pin Mapping:
 <tr>
 <td valign="top">
 
-### Analog Section
+Analog Section
 
 | ANI | RTBOX | Function |
 |:-------------:|:------:|:--------:|
@@ -243,7 +243,7 @@ Pin Mapping:
 <td width="40"></td>
 <td valign="top">
 
-### Digital Section
+Digital Section
 
 | GPIO | RTBOX | Function |
 |:-------------:|:------:|:--------:|
