@@ -182,7 +182,7 @@ This section contains hardware revisions, known issues, and design changes.
 
 ## 🛠️ Development
 
-### C2000 M.2 Test Carrier Board for P650xK6
+### - C2000 M.2 Test Carrier Board for P650xK6
 
 ![TopRender](https://github.com/RpatrikR/C2000-ControlCards/blob/main/docs/images/Carriers/M.2_P650xK6/TopRender.png)
 
@@ -197,7 +197,7 @@ Main features:
 - Access to the Control Card interfaces for development and testing
 - Intended for firmware development, hardware testing and prototyping
 
-### C2000 M.2 RTBOX Interface Adapter for P650xK6
+### - C2000 M.2 RTBOX Interface Adapter for P650xK6
 
 ![TopRender](https://github.com/RpatrikR/C2000-ControlCards/blob/main/docs/images/Carriers/M.2_P650xK6_RTBOX/TopRender.png)
 
@@ -212,6 +212,80 @@ Main features:
 - 3.3 V and GND connections
 - Enables connection of the P650xK6 Control Card to RT Box hardware
 - Intended for firmware development, hardware testing and prototyping
+
+Pin Mapping:
+
+<table>
+<tr>
+<td valign="top">
+
+### Analog Section
+
+| ANI | RTBOX | Function |
+|:-------------:|:------:|:--------:|
+| A0  | AO7  | - |
+| A1  | AO6  | - |
+| A2  | AO5  | - |
+| A3  | AO4  | - |
+| C4  | AO3  | - |
+| C5  | AO2  | - |
+| C6  | AO1  | - |
+| A11 | AO8  | - |
+| A10 | AO9  | - |
+| A6  | AO10 | - |
+| B7  | AO11 | - |
+| B6  | AO12 | - |
+| B1  | AO13 | - |
+| A15 | AO14 | - |
+| A14 | AO15 | - |
+
+</td>
+<td width="40"></td>
+<td valign="top">
+
+### Digital Section
+
+| GPIO | RTBOX | Function |
+|:-------------:|:------:|:--------:|
+| GPIO0  | DI20 | ePWM1A  |
+| GPIO1  | DI19 | ePWM1B  |
+| GPIO2  | DI18 | ePWM2A  |
+| GPIO3  | DI17 | ePWM2B  |
+| GPIO4  | DI16 | ePWM3A  |
+| GPIO10 | DI5  | ePWM6A  |
+| GPIO11 | DI4  | ePWM6B  |
+| GPIO12 | DI3  | ePWM7A  |
+| GPIO13 | DI2  | ePWM7B  |
+| GPIO14 | DI1  | ePWM8A  |
+| GPIO15 | DI0  | ePWM8B  |
+| GPIO92 | DI6  | - |
+| GPIO91 | DI7  | - |
+| GPIO86 | DI21 | - |
+| GPIO85 | DI22 | - |
+| GPIO25 | DI23 | - |
+| GPIO60 | DI24 | - |
+| GPIO59 | DI25 | - |
+| GPIO58 | DI26 | - |
+| GPIO61 | DI27 | - |
+| GPIO41 | DO0  | - |
+| GPIO62 | DO3  | eQEP_3A |
+| GPIO63 | DO7  | eQEP_3B |
+| GPIO64 | DO5  | eQEP_3S |
+| GPIO65 | DO4  | eQEP_3I |
+| GPIO43 | DO16 | - |
+| GPIO69 | DO17 | - |
+| GPIO42 | DO18 | - |
+| GPIO80 | DO19 | - |
+| GPIO78 | DO20 | - |
+| GPIO73 | DO21 | - |
+| GPIO71 | DO22 | - |
+| GPIO70 | DO23 | - |
+| GPIO47 | DO24 | - |
+
+</td>
+</tr>
+</table>
+
 
 
 
