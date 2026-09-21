@@ -182,7 +182,9 @@ This section contains hardware revisions, known issues, and design changes.
 
 ## 🛠️ Development
 
-### - C2000 M.2 Test Carrier Board for P650xK6
+### 🔌C2000 M.2 Test Carrier Board for P650xK6
+
+**General-purpose development & breakout board**
 
 ![TopRender](https://github.com/RpatrikR/C2000-ControlCards/blob/main/docs/images/Carriers/M.2_P650xK6/TopRender.png)
 
@@ -197,7 +199,9 @@ Main features:
 - Access to the Control Card interfaces for development and testing
 - Intended for firmware development, hardware testing and prototyping
 
-### - C2000 M.2 RTBOX Interface Adapter for P650xK6
+### 🔄 C2000 M.2 RTBOX Interface Adapter for P650xK6
+
+**Dedicated RT Box interface adapter**
 
 ![TopRender](https://github.com/RpatrikR/C2000-ControlCards/blob/main/docs/images/Carriers/M.2_P650xK6_RTBOX/TopRender.png)
 
