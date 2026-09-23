@@ -4,6 +4,8 @@
 
 High-performance control card with TMS320F28P650SK6 or TMS320F28P650DK6. Card is assembled with HTQFP-100 package
 
+WARNING! This ControlCard uses the M.2 connector ONLY as a mechanical interface. M.2 communication is NOT supported.
+
 ![TopRender](https://github.com/RpatrikR/C2000-ControlCards/blob/main/docs/images/M.2/TopRender.png)
 
 ## ✨ Features
@@ -16,6 +18,17 @@ High-performance control card with TMS320F28P650SK6 or TMS320F28P650DK6. Card is
   - On-Board precision **3.0V 0.1%** reference
   - All analog inputs include a **100 Ω / 1 nF RC low-pass (bucket) filter**.
 - On Board Status(STS) LED on GPIO200
+
+## 🎯 Possible applications
+- Power electronics control
+- Motor control
+- Digital power converters
+- Grid-connected converters
+- Battery storage systems
+- HIL / real-time simmulations
+- Rapid control prototyping
+- Research and education
+
 
 ## ⚡Electrical Characteristics
 - Supply voltage **3.3V**
@@ -40,8 +53,6 @@ The analog inputs are **not protected** against overvoltage.
 - Absolute maximum input voltage: **3.3 V**
 - Exceeding this voltage may cause **permanent damage** to the DSP.
 - The carrier board **must implement appropriate protection circuitry**
-
-This ControlCard uses the M.2 connector ONLY as a mechanical interface. M.2 communication is NOT supported.
 
 ## 🧰 Recommended Components
 
@@ -177,8 +188,9 @@ This section contains hardware revisions, known issues, and design changes.
 
 ### Hardware Revision v1.0
 - Release Date: 1.9.2026
-- Known issues
-   - Manufactured with OSP finish instead of ENIG, this version is not recommended for repeated insertion into the M.2 connector
+- PCB finish: OSP
+- Limitations: Not intended for repeated M.2 insertion cycles
+- Future revision: ENIG finish planned
 
 ## 🛠️ Development
 
