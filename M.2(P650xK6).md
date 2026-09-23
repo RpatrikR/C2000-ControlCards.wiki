@@ -5,7 +5,7 @@
 High-performance control card with TMS320F28P650SK6 or TMS320F28P650DK6. Card is assembled with HTQFP-100 package
 <div align="center">
 
-**WARNING**
+**!! WARNING !!**
 
 **This ControlCard uses the M.2 connector ONLY as a mechanical interface. M.2 communication is NOT supported.**
 </div>
