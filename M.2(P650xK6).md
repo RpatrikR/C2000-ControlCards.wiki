@@ -111,7 +111,7 @@ Top Side
 | 9  | GPIO0   | GPIO  | ePWM1A |
 | 11 | **GND** | Power | 🔵 |
 | 13 | **GND** | Power | 🔵 |
-| 15 | GPIO86  | GPIO  | ePWM13B |
+| 15 | GPIO86 -> rev1.0 <br> GPIO90 -> rev1.1  | GPIO  | - |
 | 17 | GPIO85  | GPIO  | ePWM13A |
 | 19 | GPIO25  | GPIO  | - |
 | 21 | GPIO80  | GPIO  | - |
@@ -195,7 +195,12 @@ This section contains hardware revisions, known issues, and design changes.
 - Release Date: 1.9.2026
 - PCB finish: OSP
 - Limitations: Not intended for repeated M.2 insertion cycles
-- Future revision: ENIG finish planned
+- Future revision: ENIG finish planned+
+
+### Hardware Revision v1.1
+- Release Date: ?
+- Added cJTAG and SCIB pads on the bottom of the Control Card
+- GPIO86 swapped for GPIO90 on the M.2 Connector
 
 ## 🛠️ Development
 
