@@ -219,7 +219,7 @@ This section contains hardware revisions, known issues, and design changes.
 - Release Date: 1.9.2026
 - PCB finish: OSP
 - Limitations: Not intended for repeated M.2 insertion cycles
-- Future revision: ENIG finish planned+
+- Future revision: ENIG finish planned
 
 ### Hardware Revision v1.1
 - Release Date: ?
@@ -279,7 +279,7 @@ Main features:
 
 Notice:
 
-- When programming M.2 using onboard XDS110, cJTAG interface must be selected in Code Composer Studio
+- When programming the M.2 Control Card using the onboard XDS110, the cJTAG interface must be selected in Code Composer Studio
 
 Pin Mapping:
 
