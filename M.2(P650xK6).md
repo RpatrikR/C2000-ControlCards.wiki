@@ -14,6 +14,10 @@ High-performance control card with TMS320F28P650SK6 or TMS320F28P650DK6. Card is
  <img src="https://github.com/RpatrikR/C2000-ControlCards/blob/main/docs/images/M.2/TopRender.png" width="1200">
 </p>
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/RpatrikR/C2000-ControlCards/main/docs/images/M.2/Animation.gif" width="300">
+</p>
+
 ## ✨ Features
 
 - 6-Layer PCB
