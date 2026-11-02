@@ -105,6 +105,21 @@ The control card includes an **BOOT DIP switch (SW2)** that allows selection of 
 
 ## 📌Control Card Pinout
 
+### Interactive Pinout
+
+Explore the connector using the interactive pinout. Hover over individual contacts to display signal information and click a contact to view detailed information.
+
+<p align="center">
+  <a href="https://rpatrikr.github.io/C2000-ControlCards">
+    <img src="https://img.shields.io/badge/OPEN-INTERACTIVE%20PINOUT-2ea44f?style=for-the-badge&logo=github" alt="Open Interactive Pinout">
+  </a>
+</p>
+
+<p align="center">
+  <em>Interactive M.2 connector pinout – P650xK6</em>
+</p>
+
+
 Refer to Datasheet for alternative pin functions
 
 <table>
