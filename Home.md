@@ -47,4 +47,5 @@ By standardizing the control interface, the project also facilitates rapid proto
 - Patrik Resutík
 - Jozef Šedo
 - Michal Praženica
+- Matej Sládek
 
