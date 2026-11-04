@@ -21,7 +21,6 @@ By standardizing the control interface, the project also facilitates rapid proto
 ## 📦Available Control Cards
 
 - [M.2 (2260) Control Card with P650xK6 DSP](M.2(P650xK6))
-- [PCIe x16 Control Card with P650xK6 DSP](PCIe‐x16(P650xK6))
 
 ***
 
