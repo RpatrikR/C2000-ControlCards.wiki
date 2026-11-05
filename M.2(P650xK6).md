@@ -17,7 +17,7 @@ High-performance control card with TMS320F28P650SK6 or TMS320F28P650DK6. Card is
 ## 3D overview
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/RpatrikR/C2000-ControlCards/main/docs/images/M.2/Animation.gif" width="300">
+  <img src="https://raw.githubusercontent.com/RpatrikR/C2000-ControlCards/main/docs/images/M.2/Animation.gif" width="800">
 </p>
 
 ## ✨ Features
@@ -263,6 +263,12 @@ This section contains hardware revisions, known issues, and design changes.
  <img src="https://github.com/RpatrikR/C2000-ControlCards/blob/main/docs/images/Carriers/M.2_P650xK6/TopRender.png" width="900">
 </p>
 
+3D overview
+
+<p align="center">
+  <img src="https://github.com/RpatrikR/C2000-ControlCards/blob/main/docs/images/Carriers/M.2_P650xK6/Animation.gif" width="800">
+</p>
+
 The C2000 M.2 Test Carrier Board is a development and testing carrier board for the P650xK6 M.2 Control Card. It provides direct access to the Control Card I/O through standard 2.54 mm pin headers, allowing the P650xK6 to be easily connected to external hardware and test equipment.
 
 Main features:
@@ -284,6 +290,12 @@ Main features:
 
 <p align="center">
  <img src="https://github.com/RpatrikR/C2000-ControlCards/blob/main/docs/images/Carriers/M.2_P650xK6_RTBOX/TopRender.png" width="900">
+</p>
+
+3D Overview
+
+<p align="center">
+  <img src="https://github.com/RpatrikR/C2000-ControlCards/blob/main/docs/images/Carriers/M.2_P650xK6_RTBOX/Animation.gif" width="800">
 </p>
 
 The RT Box M.2 Adapter Board is an interface board designed to connect the P650xK6 M.2 Control Card to the RT Box LaunchPad Interface. It converts the M.2 connector signals of the Control Card into a standard header interface compatible with the RT Box hardware, providing direct access to the Control Card I/O for development and testing. Additionally, the board integrates an XDS110 programmer and debugger, enabling direct programming and debugging of the M.2 Control Card without requiring an external JTAG programmer.
