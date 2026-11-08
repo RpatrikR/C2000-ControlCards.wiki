@@ -316,6 +316,21 @@ Notice:
 
 - When programming the M.2 Control Card using the onboard XDS110, the cJTAG interface must be selected in Code Composer Studio
 
+
+Interactive Pinout:
+
+Explore the connector using the interactive pinout. Hover over individual contacts to display signal information and click a contact to view detailed information.
+
+<p align="center">
+  <a href="https://rpatrikr.github.io/C2000-ControlCards/plexim/" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/OPEN-INTERACTIVE%20PINOUT-2ea44f?style=for-the-badge&logo=github" alt="Open Interactive Pinout">
+  </a>
+</p>
+
+<p align="center">
+  <em>Interactive RTBOX pinout - P650xK6</em>
+</p>
+
 Pin Mapping:
 
 <table>
