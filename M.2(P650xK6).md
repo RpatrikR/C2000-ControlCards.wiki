@@ -53,7 +53,7 @@ High-performance control card with TMS320F28P650SK6 or TMS320F28P650DK6. Card is
 ## 📋Carrier board requirements
 
 The carrier board **must**:
-- Provide a regulated **3.3 V ±5%** power supply
+- Provide a regulated **3.3 V ±2%** power supply
 - Be capable of supplying at least **500 mA** @ 3.3V
 - Provide sufficient power supply decoupling close to the board connector
 - Ensure that the voltage on any analog input **never exceeds 3.3 V (absolute maximum rating)**
