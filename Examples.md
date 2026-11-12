@@ -79,7 +79,7 @@ __interrupt void cpuTimer0ISR(void)
 The LED STS connected to GPIO200 blinks periodically with a period of 1 second. The LED remains ON for 500 ms and OFF for 500 ms.
 
 #### 8. Download
-- [CCS Project (.zip)](https://github.com/RpatrikR/C2000-ControlCards/blob/main/examples/ControlCard_ComplexExample.zip)
+- [Hello_World_Example (.zip)](https://github.com/RpatrikR/C2000-ControlCards/blob/main/examples/ControlCard_HelloWorldExample.zip)
 
 
 ##### Key Concepts Demonstrated
