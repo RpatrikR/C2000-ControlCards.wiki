@@ -78,6 +78,10 @@ __interrupt void cpuTimer0ISR(void)
 
 The LED STS connected to GPIO200 blinks periodically with a period of 1 second. The LED remains ON for 500 ms and OFF for 500 ms.
 
+#### 8. Download
+
+
+
 ##### Key Concepts Demonstrated
 
 - GPIO digital output configuration.
