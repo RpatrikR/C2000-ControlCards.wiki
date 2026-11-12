@@ -94,9 +94,10 @@ The LED STS connected to GPIO200 blinks periodically with a period of 1 second. 
 
 
 
-### 👋**Serus Stefan**
+### 👋Project 02 – 3-phase PWM + ADC + Transformations
 
 
-
+#### 8. Download
+- [Complex_Example (.zip)](https://github.com/RpatrikR/C2000-ControlCards/blob/main/examples/ControlCard_ComplexExample.zip)
 
 
