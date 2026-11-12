@@ -61,7 +61,7 @@ N = 200 \cdot 10^6 \cdot 0.5
 \boxed{N = 100\,000\,000}
 \]
 
-$$ PRD = T_{timer} f_{sysclk} - 1 = 0,5 . 200 . 10^6 - 1 = 99 999 999$$ 
+$$ PRD = T_{timer} f_{sysclk} - 1 = 0,5 . 200 . 10^6 - 1 = 99\999\999$$ 
 
 Therefore, the timer generates an interrupt after 100 million clock cycles.
 
