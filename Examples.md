@@ -95,6 +95,11 @@ The LED STS connected to GPIO200 blinks periodically with a period of 1 second. 
 
 
 ### 👋Project 02 – 3-phase PWM + ADC + Transformations
+![GPIO](https://img.shields.io/badge/Peripherals-GPIO-blue)
+![Timer](https://img.shields.io/badge/Peripherals-CPU_Timer-orange)
+![PWM](https://img.shields.io/badge/Peripherals-ePWM-red)
+![ADC](https://img.shields.io/badge/Peripherals-ADC-yellow)
+![Interrupt](https://img.shields.io/badge/Mechanism-Interrupt-green)
 
 
 #### 8. Download
