@@ -15,7 +15,7 @@ This example blinks the LED on **GPIO200** with period 1s and duty 50%
  <img src="https://github.com/RpatrikR/C2000-ControlCards/blob/main/docs/images/Example_Images/CpuTimer.svg" width="1200">
 </p>
 
-$$ PRD = T_{timer} f_{sysclk} - 1 = 0,5 . 200 . 10^6 - 1 = 99999999$$ 
+$$ PRD = T_{timer} f_{sysclk} - 1 = 0,5 . 200 . 10^6 - 1 = 99 999 999$$ 
 
 ### 👋**Serus Stefan**
 
