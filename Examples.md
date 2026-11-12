@@ -12,19 +12,19 @@ Example projects and source code for development using the **M.2 Control Card**.
 This example blinks the LED on **GPIO200** with period 1s and duty 50%
 
 
-# Project 01 – LED Blinking Using a Hardware Timer
+### Project 01 – LED Blinking Using a Hardware Timer
 
 ![GPIO](https://img.shields.io/badge/Peripherals-GPIO-blue)
 ![Timer](https://img.shields.io/badge/Peripherals-CPU_Timer-orange)
 ![Interrupt](https://img.shields.io/badge/Mechanism-Interrupt-green)
 
-## 1. Project Description
+#### 1. Project Description
 
 The purpose of this project is to demonstrate the configuration of a GPIO digital output and the use of a hardware timer to generate periodic interrupts.
 
 An LED connected to pin **GPIO200** periodically changes its state. The output state is toggled inside the timer interrupt service routine (ISR).
 
-## 2. Technical Specifications
+#### 2. Technical Specifications
 
 | Parameter | Value |
 |:---|---:|
@@ -38,13 +38,13 @@ An LED connected to pin **GPIO200** periodically changes its state. The output s
 | LED ON time | 500 ms |
 | LED OFF time | 500 ms |
 
-## 3. Operating Principle
+#### 3. Operating Principle
 
 After microcontroller initialization, GPIO200 is configured as a digital output. The hardware timer is then configured to generate an interrupt every **500 ms**.
 
 Each time the interrupt occurs, the logic level of GPIO200 is toggled, changing the LED state.
 
-### Timing Diagram
+##### Timing Diagram
 
 ```text
 GPIO200
@@ -64,7 +64,7 @@ GPIO200
 - Blinking period: 1 s
 - Duty cycle: 50 %
 
-## 4. Timer Configuration Calculation
+#### 4. Timer Configuration Calculation
 
 With a system clock frequency of 200 MHz, the clock period is:
 
@@ -84,7 +84,7 @@ N = 200 \cdot 10^6 \cdot 0.5
 
 Therefore, the timer generates an interrupt after 100 million clock cycles.
 
-## 5. Initialization Procedure
+#### 5. Initialization Procedure
 
 1. Initialize the microcontroller system clock (SYSCLK = 200 MHz).
 2. Configure GPIO200 as a digital output.
@@ -93,7 +93,7 @@ Therefore, the timer generates an interrupt after 100 million clock cycles.
 5. Enable the timer interrupt in the PIE and CPU interrupt system.
 6. Start the timer.
 
-## 6. Interrupt Service Routine
+#### 6. Interrupt Service Routine
 
 Each timer interrupt toggles the output state of GPIO200.
 
@@ -109,11 +109,11 @@ __interrupt void cpuTimer0ISR(void)
 
 *Note: The example uses the Driverlib API. The actual timer and interrupt configuration depends on the specific C2000 device and project configuration.*
 
-## 7. Expected Result
+#### 7. Expected Result
 
 The LED connected to GPIO200 blinks periodically with a period of 1 second. The LED remains ON for 500 ms and OFF for 500 ms.
 
-### Key Concepts Demonstrated
+##### Key Concepts Demonstrated
 
 - GPIO digital output configuration.
 - CPU Timer configuration.
