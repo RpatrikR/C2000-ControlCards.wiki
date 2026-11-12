@@ -12,7 +12,7 @@ Example projects and source code for development using the **M.2 Control Card**.
 This example blinks the LED on **GPIO200** with period 1s and duty 50%
 
 <p align="center">
- <!-- <img src="https://github.com/RpatrikR/C2000-ControlCards/blob/main/docs/images/M.2/TopRender.png" width="1200"> -->
+ <img src="https://github.com/RpatrikR/C2000-ControlCards/blob/main/docs/images/Example_Images/CpuTimer.svg" width="1200">
 </p>
 
 ### 👋**Serus Stefan**
