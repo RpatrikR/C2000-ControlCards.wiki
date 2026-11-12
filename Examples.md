@@ -16,7 +16,7 @@ Example projects and source code for development using the **M.2 Control Card**.
 
 #### 1. Project Description
 
-The purpose of this project is to demonstrate the configuration of a GPIO digital output and the use of a hardware timer to generate periodic interrupts.
+The purpose of this project is to demonstrate the configuration of a GPIO digital output and the use of a hardware timer CpuTimer0 to generate periodic interrupts.
 
 An LED connected to pin **GPIO200** periodically changes its state. The output state is toggled inside the timer interrupt service routine (ISR).
 
@@ -45,21 +45,7 @@ Each time the interrupt occurs, the logic level of GPIO200 is toggled, changing 
 
 #### 4. Timer Configuration Calculation
 
-With a system clock frequency of 200 MHz, the clock period is:
-
-\[
-T_{SYSCLK} = \frac{1}{200 \cdot 10^6} = 5\,ns
-\]
-
-The required timer interrupt period is 500 ms. Assuming no additional clock prescaling, the required number of timer clock cycles is:
-
-\[
-N = 200 \cdot 10^6 \cdot 0.5
-\]
-
-\[
-\boxed{N = 100\,000\,000}
-\]
+The required timer interrupt period is 500 ms. Assuming no additional clock prescaling and system clock frequency of 200 MHz, then value of period register PRD is:
 
 $$ PRD = T_{timer} f_{sysclk} - 1 = 0,5 . 200 . 10^6 - 1 = 99\ 999\ 999$$ 
 
@@ -68,10 +54,10 @@ Therefore, the timer generates an interrupt after 100 million clock cycles.
 #### 5. Initialization Procedure
 
 1. Initialize the microcontroller system clock (SYSCLK = 200 MHz).
-2. Configure GPIO200 as a digital output.
-3. Set the initial LED state.
-4. Configure CPU Timer with a period of 500 ms.
-5. Enable the timer interrupt in the PIE and CPU interrupt system.
+2. Enable the timer interrupt in the PIE and CPU interrupt system.
+3. Configure GPIO200 as a digital output.
+4. Set the initial LED state.
+5. Configure CPU Timer with a period of 500 ms.
 6. Start the timer.
 
 #### 6. Interrupt Service Routine
@@ -88,11 +74,9 @@ __interrupt void cpuTimer0ISR(void)
 }
 ```
 
-*Note: The example uses the Driverlib API. The actual timer and interrupt configuration depends on the specific C2000 device and project configuration.*
-
 #### 7. Expected Result
 
-The LED connected to GPIO200 blinks periodically with a period of 1 second. The LED remains ON for 500 ms and OFF for 500 ms.
+The LED STS connected to GPIO200 blinks periodically with a period of 1 second. The LED remains ON for 500 ms and OFF for 500 ms.
 
 ##### Key Concepts Demonstrated
 
