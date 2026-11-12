@@ -8,11 +8,7 @@ The examples provide a starting point for development and demonstrate basic func
 
 Example projects and source code for development using the **M.2 Control Card**.
 
-### 👋**Hello World**
-This example blinks the LED on **GPIO200** with period 1s and duty 50%
-
-
-### Project 01 – LED Blinking Using a Hardware Timer
+### 👋Project 01 – Embedded Hello World - LED Blinking
 
 ![GPIO](https://img.shields.io/badge/Peripherals-GPIO-blue)
 ![Timer](https://img.shields.io/badge/Peripherals-CPU_Timer-orange)
@@ -28,15 +24,12 @@ An LED connected to pin **GPIO200** periodically changes its state. The output s
 
 | Parameter | Value |
 |:---|---:|
-| Microcontroller | TI C2000 |
 | System clock frequency (SYSCLK) | 200 MHz |
 | GPIO pin | GPIO200 |
 | Peripheral module | CPU Timer |
 | Timing mechanism | Interrupt |
 | Blinking period | 1 s |
 | Duty cycle | 50 % |
-| LED ON time | 500 ms |
-| LED OFF time | 500 ms |
 
 #### 3. Operating Principle
 
@@ -46,23 +39,9 @@ Each time the interrupt occurs, the logic level of GPIO200 is toggled, changing 
 
 ##### Timing Diagram
 
-```text
-GPIO200
-
-   1  ┌─────────┐         ┌─────────┐
-      │         │         │         │
-   0  ┘         └─────────┘         └─────────
-      0        0.5        1        1.5        2 s
-
-         ON        OFF       ON        OFF
-
-         <--- 500 ms --->
-```
-
-- LED ON time: 500 ms
-- LED OFF time: 500 ms
-- Blinking period: 1 s
-- Duty cycle: 50 %
+<p align="center">
+ <img src="https://github.com/RpatrikR/C2000-ControlCards/blob/main/docs/images/Example_Images/CpuTimer.svg" width="1200">
+</p>
 
 #### 4. Timer Configuration Calculation
 
@@ -81,6 +60,8 @@ N = 200 \cdot 10^6 \cdot 0.5
 \[
 \boxed{N = 100\,000\,000}
 \]
+
+$$ PRD = T_{timer} f_{sysclk} - 1 = 0,5 . 200 . 10^6 - 1 = 99 999 999$$ 
 
 Therefore, the timer generates an interrupt after 100 million clock cycles.
 
@@ -121,11 +102,9 @@ The LED connected to GPIO200 blinks periodically with a period of 1 second. The 
 - Interrupt Service Routine (ISR) implementation.
 
 
-<p align="center">
- <img src="https://github.com/RpatrikR/C2000-ControlCards/blob/main/docs/images/Example_Images/CpuTimer.svg" width="1200">
-</p>
 
-$$ PRD = T_{timer} f_{sysclk} - 1 = 0,5 . 200 . 10^6 - 1 = 99 999 999$$ 
+
+
 
 ### 👋**Serus Stefan**
 
