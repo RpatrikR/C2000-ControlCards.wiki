@@ -246,9 +246,9 @@ The inverse Park transformation converts the rotating reference components in th
 
 The inputs are:
 
-- d-axis reference value (\(d\))
-- q-axis reference value (\(q\))
-- Reference angle (\(\theta\))
+- d-axis reference value (d))
+- q-axis reference value (q)
+- Reference angle ( $\theta$ )
 
 The resulting α and β components are passed to the inverse Clarke transformation.
 
