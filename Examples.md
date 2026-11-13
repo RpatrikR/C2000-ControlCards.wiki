@@ -101,6 +101,14 @@ The LED STS connected to GPIO200 blinks periodically with a period of 1 second. 
 ![ADC](https://img.shields.io/badge/Peripherals-ADC-yellow)
 ![Interrupt](https://img.shields.io/badge/Mechanism-Interrupt-green)
 
+<p align="center">
+ <img src="https://github.com/RpatrikR/C2000-ControlCards/blob/main/docs/images/Example_Images/PWM_3phase.svg" width="1200">
+</p>
+
+<p align="center">
+ <img src="https://github.com/RpatrikR/C2000-ControlCards/blob/main/docs/images/Example_Images/CPU_ADC_PWM_Timing.svg" width="1200">
+</p>
+
 
 #### 8. Download
 - [Complex_Example (.zip)](https://github.com/RpatrikR/C2000-ControlCards/blob/main/examples/ControlCard_ComplexExample.zip)
