@@ -101,7 +101,7 @@ The LED STS connected to GPIO200 blinks periodically with a period of 1 second. 
 ![ADC](https://img.shields.io/badge/Peripherals-ADC-yellow)
 ![Interrupt](https://img.shields.io/badge/Mechanism-Interrupt-green)
 
-## 1. Project Description
+#### 1. Project Description
 
 The purpose of this project is to demonstrate the generation of three-phase PWM signals synchronized with ADC sampling and the implementation of inverse Park and inverse Clarke transformations.
 
@@ -111,7 +111,7 @@ Inside the ADC interrupt service routine (ISR), a reference angle is generated u
 
 The resulting three-phase reference signals are converted into PWM duty cycles and written to the compare registers of three ePWM modules.
 
-## 2. Technical Specifications
+#### 2. Technical Specifications
 
 | Parameter | Value |
 |:---|---:|
@@ -128,7 +128,7 @@ The resulting three-phase reference signals are converted into PWM duty cycles a
 | Number of measured signals | 3 |
 | Number of PWM phases | 3 |
 
-## 3. PWM Configuration
+#### 3. PWM Configuration
 
 Three ePWM modules are used to generate the three-phase PWM signals:
 
@@ -138,7 +138,7 @@ Three ePWM modules are used to generate the three-phase PWM signals:
 
 All three PWM modules operate at a switching frequency of 10 kHz using the Up-Down counter mode.
 
-### PWM Output Configuration
+##### PWM Output Configuration
 
 | PWM Module | Output | GPIO Pin |
 |:---|:---|---:|
@@ -150,7 +150,7 @@ All three PWM modules operate at a switching frequency of 10 kHz using the Up-Do
 | ePWM6 | PWM6B | GPIO11 |
 
 
-### PWM Synchronization
+##### PWM Synchronization
 
 The ePWM1 module acts as the master PWM module and provides the ADC trigger event.
 
@@ -170,7 +170,7 @@ For a PWM frequency of 10 kHz:
 $$ TBPRD=\frac{f_{TBCLK}}{2\cdot 10\ 000} = \frac{200\ 000\ 000}{2\cdot 10\ 000} = 10\ 000 $$
 
 
-## 4. ADC Configuration and Sampling
+#### 4. ADC Configuration and Sampling
 
 The ADC conversion is triggered by the ePWM1 module using the SOCA (Start of Conversion A) event.
 
@@ -192,7 +192,7 @@ After the conversions are completed, the ADCAINT1 interrupt is generated.
  <img src="https://github.com/RpatrikR/C2000-ControlCards/blob/main/docs/images/Example_Images/CPU_ADC_PWM_Timing.svg" width="1200">
 </p>
 
-### ADC Sampling Sequence
+#### ADC Sampling Sequence
 
 1. ePWM1 counter reaches PRD.
 2. ePWM1 generates the SOCA trigger.
@@ -203,7 +203,7 @@ After the conversions are completed, the ADCAINT1 interrupt is generated.
 
 **Important:** The interrupt configuration must ensure that all three ADC conversions are completed before their results are used in the ISR.
 
-## 5. Reference Angle Generation
+#### 5. Reference Angle Generation
 
 Inside the ADC interrupt service routine, a normalized sawtooth reference signal is generated.
 
@@ -214,7 +214,7 @@ The reference signal frequency is 100 Hz.
 Therefore, the reference angle is updated every ADC interrupt and completes one cycle after 100 samples.
 
 
-## 6. Inverse Park Transformation
+#### 6. Inverse Park Transformation
 
 The inverse Park transformation converts the rotating reference components in the d-q coordinate system into stationary components in the α-β coordinate system.
 
@@ -226,13 +226,13 @@ The inputs are:
 
 The resulting α and β components are passed to the inverse Clarke transformation.
 
-## 7. Inverse Clarke Transformation
+#### 7. Inverse Clarke Transformation
 
 The inverse Clarke transformation converts the stationary α-β components into three-phase reference signals.
 
 The resulting signals a, b and c represent the three-phase reference waveforms used for PWM generation.
 
-## 8. PWM Duty Cycle Generation
+#### 8. PWM Duty Cycle Generation
 
 The three-phase reference signals are converted into PWM compare values.
 
@@ -254,7 +254,7 @@ The PWM compare registers are updated during the ADC interrupt service routine.
 
 To ensure glitch-free PWM operation, shadow compare registers and synchronized shadow-to-active loading should be used.
 
-## 9. Software Execution Flow
+#### 9. Software Execution Flow
 
 The overall operation of the application can be summarized as follows:
 
@@ -298,7 +298,7 @@ The overall operation of the application can be summarized as follows:
                  Repeat Cycle
 ```
 
-## 10. Expected Result
+#### 10. Expected Result
 
 The project generates three-phase PWM signals with a switching frequency of 10 kHz.
 
@@ -308,7 +308,7 @@ The reference angle is generated at 100 Hz and used together with the user-defin
 
 These signals are converted into PWM duty cycles and continuously updated through the ADC interrupt service routine.
 
-### Key Concepts Demonstrated
+##### Key Concepts Demonstrated
 
 - Three-phase PWM generation using multiple ePWM modules.
 - Up-Down PWM counter operation.
