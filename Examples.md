@@ -158,6 +158,8 @@ The PWM counter operates in Up-Down mode, counting from zero to the period value
 
 The PWM switching frequency is given by:
 
+$$ f_{PWM}=\frac{f_{TBCLK}}{2\cdot TBPRD} = 0,5 . 200 . 10^6 - 1 = 99\ 999\ 999$$
+
 \[
 f_{PWM}=\frac{f_{TBCLK}}{2\cdot TBPRD}
 \]
@@ -210,35 +212,12 @@ After the conversions are completed, the ADCAINT1 interrupt is generated.
 
 Inside the ADC interrupt service routine, a normalized sawtooth reference signal is generated.
 
-The signal periodically increases from 0 to 1 and represents the electrical angle used by the inverse Park transformation.
+The signal periodically increases from 0 to 1 and represents the normalized electrical angle used by the inverse Park transformation.
 
 The reference signal frequency is 100 Hz.
 
-The corresponding period is:
-
-\[
-T_{\theta}=\frac{1}{100}=10\,ms
-\]
-
-Since the ADC sampling frequency is 10 kHz, the number of samples per reference signal period is:
-
-\[
-N=\frac{10\,000}{100}=100
-\]
-
 Therefore, the reference angle is updated every ADC interrupt and completes one cycle after 100 samples.
 
-The normalized angle can be converted into radians:
-
-\[
-\theta=2\pi\cdot\theta_{norm}
-\]
-
-where:
-
-\[
-0\leq\theta_{norm}<1
-\]
 
 ## 6. Inverse Park Transformation
 
@@ -248,7 +227,7 @@ The inputs are:
 
 - d-axis reference value (d))
 - q-axis reference value (q)
-- Reference angle ( $\theta$ )
+- Reference angle ($\theta$)
 
 The resulting α and β components are passed to the inverse Clarke transformation.
 
@@ -273,6 +252,10 @@ The resulting compare values are written to the corresponding ePWM compare regis
 The compare values determine the duty cycles of the individual PWM outputs.
 
 The PWM compare registers are updated during the ADC interrupt service routine.
+
+<p align="center">
+ <img src="https://github.com/RpatrikR/C2000-ControlCards/blob/main/docs/images/Example_Images/PWM_3phase.svg" width="1200">
+</p>
 
 To ensure glitch-free PWM operation, shadow compare registers and synchronized shadow-to-active loading should be used.
 
@@ -342,16 +325,7 @@ These signals are converted into PWM duty cycles and continuously updated throug
 - Inverse Clarke transformation.
 - Real-time PWM duty cycle calculation and update.
 
-
-
-<p align="center">
- <img src="https://github.com/RpatrikR/C2000-ControlCards/blob/main/docs/images/Example_Images/PWM_3phase.svg" width="1200">
-</p>
-
-
-
-
-#### 8. Download
+#### 11. Download
 - [Complex_Example (.zip)](https://github.com/RpatrikR/C2000-ControlCards/blob/main/examples/ControlCard_ComplexExample.zip)
 
 
