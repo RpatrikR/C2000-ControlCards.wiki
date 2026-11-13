@@ -65,12 +65,12 @@ Therefore, the timer generates an interrupt after 100 million clock cycles.
 Each timer interrupt toggles the output state of GPIO200.
 
 ```c
-__interrupt void cpuTimer0ISR(void)
+__interrupt void CpuTimer0_Isr(void)
 {
-    GPIO_togglePin(200);
+    LED_STS_TOG;
 
-    // Acknowledge interrupt
-    Interrupt_clearACKGroup(INTERRUPT_ACK_GROUP1);
+    CpuTimer0Regs.TCR.bit.TIF = 1;
+    PieCtrlRegs.PIEACK.bit.ACK1 = 1;
 }
 ```
 
