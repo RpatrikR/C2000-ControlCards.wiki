@@ -191,6 +191,10 @@ All three channels are triggered by the same ePWM1 SOCA event, allowing synchron
 
 After the conversions are completed, the ADCAINT1 interrupt is generated.
 
+<p align="center">
+ <img src="https://github.com/RpatrikR/C2000-ControlCards/blob/main/docs/images/Example_Images/CPU_ADC_PWM_Timing.svg" width="1200">
+</p>
+
 ### ADC Sampling Sequence
 
 1. ePWM1 counter reaches PRD.
@@ -368,9 +372,7 @@ These signals are converted into PWM duty cycles and continuously updated throug
  <img src="https://github.com/RpatrikR/C2000-ControlCards/blob/main/docs/images/Example_Images/PWM_3phase.svg" width="1200">
 </p>
 
-<p align="center">
- <img src="https://github.com/RpatrikR/C2000-ControlCards/blob/main/docs/images/Example_Images/CPU_ADC_PWM_Timing.svg" width="1200">
-</p>
+
 
 
 #### 8. Download
