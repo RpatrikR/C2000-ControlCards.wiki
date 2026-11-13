@@ -1,3 +1,5 @@
+# Project 01 - LED Blinking
+
 ![GPIO](https://img.shields.io/badge/Peripherals-GPIO-blue)
 ![Timer](https://img.shields.io/badge/Peripherals-CPU_Timer-orange)
 ![Interrupt](https://img.shields.io/badge/Mechanism-Interrupt-green)
