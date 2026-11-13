@@ -1,3 +1,5 @@
+# Project 02 - Three Phase PWM / ADC / Transformations
+
 ![GPIO](https://img.shields.io/badge/Peripherals-GPIO-blue)
 ![Timer](https://img.shields.io/badge/Peripherals-CPU_Timer-orange)
 ![PWM](https://img.shields.io/badge/Peripherals-ePWM-red)
