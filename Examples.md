@@ -250,35 +250,11 @@ The inputs are:
 - q-axis reference value (\(q\))
 - Reference angle (\(\theta\))
 
-The transformation is defined as:
-
-\[
-\alpha=d\cos(\theta)-q\sin(\theta)
-\]
-
-\[
-\beta=d\sin(\theta)+q\cos(\theta)
-\]
-
 The resulting α and β components are passed to the inverse Clarke transformation.
 
 ## 7. Inverse Clarke Transformation
 
 The inverse Clarke transformation converts the stationary α-β components into three-phase reference signals.
-
-The resulting phase references are:
-
-\[
-a=\alpha
-\]
-
-\[
-b=-\frac{1}{2}\alpha+\frac{\sqrt{3}}{2}\beta
-\]
-
-\[
-c=-\frac{1}{2}\alpha-\frac{\sqrt{3}}{2}\beta
-\]
 
 The resulting signals a, b and c represent the three-phase reference waveforms used for PWM generation.
 
