@@ -160,7 +160,6 @@ The PWM switching frequency is given by:
 
 $$ f_{PWM}=\frac{f_{TBCLK}}{2\cdot TBPRD} $$
 
-
 where:
 
 - $f_{TBCLK}$ – Time-Base clock frequency
@@ -168,7 +167,7 @@ where:
 
 For a PWM frequency of 10 kHz:
 
-$$ TBPRD=\frac{f_{TBCLK}}{2\cdot 10000} = \frac{200\ 000\ 000}}{2\cdot 10\ 000} $$
+$$ TBPRD=\frac{f_{TBCLK}}{2\cdot 10\ 000} = \frac{200\ 000\ 000}{2\cdot 10\ 000} = 10\ 000 $$
 
 
 ## 4. ADC Configuration and Sampling
