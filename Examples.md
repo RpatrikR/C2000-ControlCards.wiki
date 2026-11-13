@@ -158,22 +158,18 @@ The PWM counter operates in Up-Down mode, counting from zero to the period value
 
 The PWM switching frequency is given by:
 
-$$ f_{PWM}=\frac{f_{TBCLK}}{2\cdot TBPRD} = 0,5 . 200 . 10^6 - 1 = 99\ 999\ 999$$
+$$ f_{PWM}=\frac{f_{TBCLK}}{2\cdot TBPRD} $$
 
-\[
-f_{PWM}=\frac{f_{TBCLK}}{2\cdot TBPRD}
-\]
 
 where:
 
-- \(f_{TBCLK}\) – Time-Base clock frequency
-- \(TBPRD\) – Time-Base period register value
+- $f_{TBCLK}$ – Time-Base clock frequency
+- $TBPRD$ – Time-Base period register value
 
 For a PWM frequency of 10 kHz:
 
-\[
-TBPRD=\frac{f_{TBCLK}}{2\cdot 10\,000}
-\]
+$$ TBPRD=\frac{f_{TBCLK}}{2\cdot 10000} = \frac{200\ 000\ 000}}{2\cdot 10\ 000} $$
+
 
 ## 4. ADC Configuration and Sampling
 
